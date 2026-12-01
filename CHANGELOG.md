@@ -1,3 +1,7 @@
+# v30.24
+
+- Updated for 12.1.7
+
 # v30.23
 
 - Updated for 12.1.5
